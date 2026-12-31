@@ -1,0 +1,12 @@
+{
+  "name": "agent-bearing",
+  "plugins": [
+    {
+      "name": "agent-bearing",
+      "source": {
+        "source": "local",
+        "path": "./"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "agent-bearing",
+  "description": "Project memory, working rules and safety guardrails for AI coding agents.",
+  "owner": {
+    "name": "Agent Bearing contributors"
+  },
+  "plugins": [
+    {
+      "name": "agent-bearing",
+      "source": "./",
+      "description": "Project memory, working rules and safety guardrails for AI coding agents."
+    }
+  ]
+}
