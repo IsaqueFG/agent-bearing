@@ -48,6 +48,10 @@ Any other agent that reads `AGENTS.md` gets the rules with `sync-rules`. See [Ag
 
 It is a safety net against mistakes, not a security sandbox. A command hidden in a script or in `bash -c` gets through.
 
+## Services and support
+
+Help with setup, team rules and training: [Services](docs/en/services.md).
+
 ## Credits and license
 
 The memory layout is inspired by the [Hipocampo](https://ksmit.com.br/en/blog/hipocampo) technique. Released under the [MIT License](LICENSE).

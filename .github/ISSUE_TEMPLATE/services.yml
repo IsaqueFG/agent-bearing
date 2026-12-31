@@ -1,0 +1,14 @@
+name: Service request / Pedido de serviço
+description: Setup, team rules or training. This issue is public.
+title: "[services] "
+labels: ["services"]
+body:
+  - type: textarea
+    attributes:
+      label: What do you need? / Do que precisa?
+      description: Do not include client names, code or secrets. / Sem nomes de clientes, código ou segredos.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Team size and agents used / Tamanho da equipa e agentes usados
