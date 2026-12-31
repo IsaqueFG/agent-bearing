@@ -54,6 +54,10 @@ Qualquer outro agente que leia `AGENTS.md` recebe as regras com `sync-rules`. Ve
 
 É uma rede contra enganos, não um isolamento de segurança. Um comando escondido num script ou em `bash -c` passa.
 
+## Serviços e apoio
+
+Ajuda com instalação, regras da equipa e treino: [Serviços](docs/pt-BR/services.md).
+
 ## Créditos e licença
 
 A organização da memória é inspirada na técnica [Hipocampo](https://ksmit.com.br/en/blog/hipocampo). Publicado sob a [Licença MIT](LICENSE).

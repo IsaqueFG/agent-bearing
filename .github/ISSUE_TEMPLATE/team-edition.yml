@@ -1,0 +1,20 @@
+name: Team edition interest / Interesse na edição para equipas
+description: Tell us what a paid team edition should do. This issue is public.
+title: "[team] "
+labels: ["team-edition"]
+body:
+  - type: checkboxes
+    attributes:
+      label: What would you use? / O que usaria?
+      options:
+        - label: Shared rules / Regras compartilhadas
+        - label: Dashboard / Painel
+        - label: Audit trail / Auditoria
+  - type: textarea
+    attributes:
+      label: Your situation / A sua situação
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Team size / Tamanho da equipa
