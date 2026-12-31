@@ -41,7 +41,7 @@ def render(folder: Path) -> str:
     rules = active_rules(folder)
     if not rules:
         return ""
-    language = config.load()["language"]
+    language = config.active_language()
     heading = "# Regras ativas" if language == "pt-BR" else "# Active rules"
     blocks = [f"## {rule.title(language)}\n\n{rule.body(language)}" for rule in rules]
     return "\n\n".join([heading, *blocks])

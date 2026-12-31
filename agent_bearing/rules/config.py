@@ -6,6 +6,7 @@ from pathlib import Path
 
 from agent_bearing import files
 from agent_bearing.errors import UserError
+from agent_bearing.rules import language
 
 LANGUAGES = ("en", "pt-BR")
 
@@ -17,10 +18,14 @@ def home() -> Path:
 
 def load() -> dict:
     data = files.read_json(home() / "config.json")
-    data.setdefault("language", "en")
     data.setdefault("rules", {})
     data.setdefault("clients", {})
     return data
+
+
+def active_language() -> str:
+    """The user's choice, or the system's language when there is none."""
+    return load().get("language") or language.detect()
 
 
 def save(data: dict) -> None:

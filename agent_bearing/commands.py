@@ -51,7 +51,7 @@ def init(args) -> int:
 
 def list_rules(args) -> int:
     active = {rule.id for rule in resolve.active_rules(Path.cwd())}
-    language = config.load()["language"]
+    language = config.active_language()
     for rule in catalog.catalog().values():
         print(f"[{'x' if rule.id in active else ' '}] {rule.id}: {rule.title(language)}")
     return 0

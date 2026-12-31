@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from agent_bearing import cli  # noqa: E402
+from agent_bearing.rules import language  # noqa: E402
 
 
 @pytest.fixture(autouse=True)
@@ -18,6 +19,7 @@ def home(tmp_path, monkeypatch):
     monkeypatch.setenv("AGENT_BEARING_HOME", str(path))
     for name in ("CLAUDE_PROJECT_DIR", "GROK_WORKSPACE_ROOT"):
         monkeypatch.delenv(name, raising=False)
+    monkeypatch.setattr(language, "detect", lambda: "en")  # not the machine's
     return path
 
 
