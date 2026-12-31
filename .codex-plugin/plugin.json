@@ -1,6 +1,6 @@
 {
   "name": "agent-bearing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Project memory, working rules and safety guardrails for AI coding agents.",
   "license": "MIT",
   "keywords": [

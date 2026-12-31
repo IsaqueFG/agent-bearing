@@ -41,6 +41,6 @@ Every endpoint has a typed request and response.
 <!-- pt-BR -->
 Todo endpoint tem requisição e resposta tipadas.
 ```
-A parte em português é opcional. Um arquivo com o nome de uma regra pronta a substitui. Escolha o idioma com `agent-bearing language en` ou `pt-BR`.
+A parte em português é opcional. Um arquivo com o nome de uma regra pronta a substitui. O Agent Bearing segue o idioma do sistema (português em localidades `pt`, inglês nas demais). Para fixar um, rode `agent-bearing language en` ou `pt-BR`.
 
 `AGENT_BEARING_HOME` muda a pasta de configuração.

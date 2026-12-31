@@ -23,7 +23,7 @@ claude plugin install agent-bearing@agent-bearing
 
 Depois peça: *"Configure o Agent Bearing neste projeto."* Precisa de Python 3.9+ e git. Sem outras dependências.
 
-Para ter as regras em português:
+As regras seguem o idioma do sistema. Para fixar o português:
 
 ```bash
 python3 scripts/agent_bearing.py language pt-BR
